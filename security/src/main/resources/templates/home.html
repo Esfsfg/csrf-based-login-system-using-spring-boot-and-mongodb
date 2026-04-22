@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Secure Home</title>
+</head>
+<body>
+
+<h1>Secure Home Page 🔐</h1>
+
+<p>You are logged in successfully!</p>
+
+
+<form action="/logout" method="post">
+    <button type="submit">Logout</button>
+    <input type="hidden" 
+       th:name="${_csrf.parameterName}" 
+       th:value="${_csrf.token}" />
+</form>
+
+
+</body>
+</html>
